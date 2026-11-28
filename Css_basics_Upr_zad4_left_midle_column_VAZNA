@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+<style>
+
+	.container{
+		display: flex;
+	}
+	.left-columm{ 
+background: lightyellow;
+padding: 20px, 30px, 0px, 20px;
+	 }
+	 .midle-column{
+	 	background: coral;
+padding: 10px;
+flex: 0 0 300px;
+	 }
+	.right-column{
+	background: lightseagreen;
+	text-align: center;
+	padding-left: 20px;
+	padding-right: 20px;
+	padding-top:40px ;
+}
+ul > li > a{
+color: coral;
+font-weight: bold;
+}
+
+img{
+	flex: 0 0 100px;
+}
+
+.row {
+	border-bottom: 2px soli black;
+	margin-bottom: 4px; //* razstoqnie ramka i sudurzanie otdolu *//
+	display: flex;
+	justify-content: space-between;
+	align- items: start ;
+
+}
+	.col { 
+		text- align: center;
+		flex: 0 0 200px;
+
+	 }
+
+</style>
+
+	</head>
+	<body>
+<div class = "container">
+	<div class="left-column">
+	<ul>
+		<li><a href="#">Link1</a></li>
+		<li><a href="#">Link2</a></li>
+		<li><a href="#">Link3</a></li>
+		<li><a href="#">Link4</a></li>
+	</ul>
+	</div>
+
+	<div class="midle-column">
+		<div class="row">
+			<img src="https:placehold150x50" alt="">
+			<p>Ivan Ivanov Ivanov</p>
+			<p>Team A</p>
+		</div>
+
+		<div class="row">
+			<img src="https:placehold150x50" alt="">
+			<p>Thematu Bla Blala</p>
+			<p>Team B</p>
+		</div>
+	</div>
+
+	<div class="right-column">
+		<h2>Subscribe</h2>
+		<p>contct us at design@temple</p>
+
+	</div>
+</div>
+
+
+		
+	</body>
+
+</html>
