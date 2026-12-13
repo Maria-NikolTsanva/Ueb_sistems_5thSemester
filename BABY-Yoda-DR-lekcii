@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+
+	<title>Grogu</title>
+<style>
+	*{
+		box-sizing: border-box;
+	}
+
+	body {
+
+		margin: 0;
+	}
+	.container{
+		width: 1120 px;
+		margin: 0 auto;
+	}
+
+	.header {
+		background: green;
+		color: white;
+		text-align: center;
+		padding: 30px;
+	}
+	.header h1 { /* селектира само заглавито в h1 */
+		margin: 0;  /* премахва стандартно външно разстояние в заглавието */
+	}
+	.menu{
+		background: #20232e;
+		text-align: right;
+	}
+	.menu ul{ 
+		list-style: none;
+		margin: 0;
+		padding: 0;
+	 }
+	 .menu li {
+	 	display: inline-block; /*!!!!!!!!!!  ПОДРЕЖДА ЕЛ-ТЕ ЕДИН ДО ДР!!!!!!! */
+	 }
+	 .menu a{
+	 	display: block; /*  превръщ В БЛОКОВ ЕЛ */
+	 	color: white;
+	 	text-decoration: none;
+	 	padding: 10px; /* създава пространство около връзките*/
+	 }
+	 .menu a:hover{
+	 	background: white;
+	 	color: green;
+	 }
+	 .column {
+	 	width: 33.33%;
+		float: left; /* разплг кол-ни една до др отляво надясно */
+		padding: 30px; /* създава вътрешно разстояние мжу съдрж и крайща на колоната  */
+	 }
+	 .column img 
+	 {
+	 	width:55% ; /*снимката заема окл 50% от вътреш ширина на кл */
+	 	float: left; /*снимката застава вляво а тескта я обгръща */
+	 	margin-right:5x; /*разстояние мжу снимката и текста*/
+	 }
+	 	.column h2{
+	 		color: green;
+	 		text-align: center;
+	 	}
+	 	.column p{
+	 		text-align: justify;
+	 	}
+
+
+</style>
+
+	</head>
+	<body>
+
+		<div class="container"></div>
+
+	<div class="header">
+			<h1>Biogragraphical information</h1>
+		</div>
+
+		<div class="menu">
+			<ul>
+				<li> <a href="#">Chapter 1</a></li>
+				<li> <a href="#">Chapter 2</a></li>
+				<li> <a href="#">Chapter 3</a></li>
+				<li> <a href="#">Chapter 4</a></li>
+				<li> <a href="#">Chapter 5</a></li>
+
+			</ul>
+
+		</div>
+
+		<div class="main">
+			<div class="column">
+				<h2>Grogu</h2>
+				<img src="gr1.webp" alt="Grogu">
+				<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+				tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+				quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+				consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+				cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat</p>
+			</div>	
+			<div class="column">
+				<h2>Grogu</h2>
+				<img src="gr2.webp" alt="Grogu">
+				<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+				tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+				quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+				consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+				cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat</p>
+			</div>	
+			</div>
+			<div class="column">
+				<h2>Grogu</h2>
+				<img src="gr.webp" alt="Grogu">
+				<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+				tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+				quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+				consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+				cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat</p>
+			</div>	
+			</div>
+
+
+		</div>
+		
+	</body>
+
+</html>
