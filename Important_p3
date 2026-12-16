@@ -1,0 +1,28 @@
+img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+zaoblqne 
+img {
+    border-radius: 15px;
+}
+-- naml br kol
+.item {
+    flex-basis: 350px;
+    margin-right: 40px;
+}
+--- 
+justify-content: flex-end;/ start, center / space evently /
+around 
+
+-- promqna tekst snimka 
+position: absolute;
+top: 20px;
+left: 55px;
+
+-- 
+sqnka 
+.item {
+    box-shadow: 5px 5px 10px gray;
+}
