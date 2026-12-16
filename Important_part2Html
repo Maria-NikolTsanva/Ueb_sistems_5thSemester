@@ -1,0 +1,139 @@
+</head> <!-- Край на частта с настройките и стиловете -->
+
+<body> <!-- Начало на видимото съдържание -->
+
+    <div class="bg-dark"> <!-- Тъмната горна секция -->
+
+        <div class="container"> <!-- Контейнер с ширина 1170px, центриран на страницата -->
+
+            <div class="row j-between align-center"> <!-- Хоризонтална редица, разпределена и вертикално центрирана -->
+
+                <div class="logo"> <!-- Контейнер за логото -->
+
+                    U<span class="text-blue">E - </span>VARNA
+                    <!-- Само текстът в span е син, останалият е бял -->
+
+                </div> <!-- Край на логото -->
+
+                <ul class="nav row"> <!-- Неподреден списък, оформен като хоризонтално меню -->
+
+                    <li class="nav-item"> <!-- Първи елемент от менюто -->
+                        <a href="" class="nav-link active">Home</a>
+                        <!-- Активен линк със син текст и рамка -->
+                    </li> <!-- Край на първия елемент -->
+
+                    <li class="nav-item"> <!-- Втори елемент -->
+                        <a href="" class="nav-link">Services</a>
+                        <!-- Линк Services -->
+                    </li>
+
+                    <li class="nav-item"> <!-- Трети елемент -->
+                        <a href="" class="nav-link">Features</a>
+                        <!-- Линк Features -->
+                    </li>
+
+                    <li class="nav-item"> <!-- Четвърти елемент -->
+                        <a href="" class="nav-link">Portfolio</a>
+                        <!-- Линк Portfolio -->
+                    </li>
+
+                    <li class="nav-item"> <!-- Пети елемент -->
+                        <a href="" class="nav-link">Contact</a>
+                        <!-- Линк Contact -->
+                    </li>
+
+                </ul> <!-- Край на навигационния списък -->
+
+            </div> <!-- Край на хоризонталната редица -->
+
+        </div> <!-- Край на container -->
+
+    </div> <!-- Край на тъмната секция -->
+
+
+    <div class="wrapper"> <!-- Общ родителски контейнер за снимката и надписите -->
+
+        <div class="img-overlay"></div>
+        <!-- Празен div, който получава фонова снимка от CSS -->
+
+        <div class="text-headings"> <!-- Контейнер за текстовете върху снимката -->
+
+            <div class="heading-1">"GROW.NOURISH.BUILD."</div>
+            <!-- Първи надпис върху снимката -->
+
+            <div class="heading-2">WE FOLLOW A NEW VISION</div>
+            <!-- Втори надпис върху снимката -->
+
+        </div> <!-- Край на контейнера за надписите -->
+
+    </div> <!-- Край на wrapper -->
+
+
+    <div class="bg-blue"> <!-- Начало на синята секция -->
+
+        <div class="container"> <!-- Центрираме съдържанието на секцията -->
+
+            <div class="h1">SERVICES</div>
+            <!-- Заглавие на секцията -->
+
+            <span class="white-border"></span>
+            <!-- Малката бяла линия под заглавието -->
+
+            <div class="row"> <!-- Подреждаме четирите колони една до друга -->
+
+                <div class="item"> <!-- Първа колона -->
+
+                    <div class="item-title">Coffee</div>
+                    <!-- Заглавие на първата колона -->
+
+                    <div class="item-text">
+                        Apple pie Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio, accusamus ab magnam quod ullam nulla, esse veniam molestias, aut voluptatem autem provident inventore temporibus laborum, minus id placeat officiis quos.
+                    </div> <!-- Текст на първата колона -->
+
+                </div> <!-- Край на първата колона -->
+
+
+                <div class="item"> <!-- Втора колона -->
+
+                    <div class="item-title">Coffee</div>
+                    <!-- Заглавие на втората колона -->
+
+                    <div class="item-text">
+                        Apple pie Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio, accusamus ab magnam quod ullam nulla, esse veniam molestias, aut voluptatem autem provident inventore temporibus laborum, minus id placeat officiis quos.
+                    </div> <!-- Текст на втората колона -->
+
+                </div> <!-- Край на втората колона -->
+
+
+                <div class="item"> <!-- Трета колона -->
+
+                    <div class="item-title">Coffee</div>
+                    <!-- Заглавие на третата колона -->
+
+                    <div class="item-text">
+                        Apple pie Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio, accusamus ab magnam quod ullam nulla, esse veniam molestias, aut voluptatem autem provident inventore temporibus laborum, minus id placeat officiis quos.
+                    </div> <!-- Текст на третата колона -->
+
+                </div> <!-- Край на третата колона -->
+
+
+                <div class="item"> <!-- Четвърта колона -->
+
+                    <div class="item-title">Coffee</div>
+                    <!-- Заглавие на четвъртата колона -->
+
+                    <div class="item-text">
+                        Apple pie Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio, accusamus ab magnam quod ullam nulla, esse veniam molestias, aut voluptatem autem provident inventore temporibus laborum, minus id placeat officiis quos.
+                    </div> <!-- Текст на четвъртата колона -->
+
+                </div> <!-- Край на четвъртата колона -->
+
+            </div> <!-- Край на row -->
+
+        </div> <!-- Край на container -->
+
+    </div> <!-- Край на синята секция -->
+
+</body> <!-- Край на видимото съдържание -->
+
+</html> <!-- Край на HTML документа -->
