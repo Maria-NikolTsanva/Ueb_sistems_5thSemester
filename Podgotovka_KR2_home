@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+<style>
+	
+	*{
+		box-sizing: border-box;
+	}
+	body{
+		margin: 0;
+		font-family: Arial;
+	}
+	.header{
+	background: orange;
+	text-align: center;
+	padding: 30px 0px;
+	color: white;
+	}
+	.container{
+		width: 1100;
+		margin: 0px;
+	}
+	.row{
+		display: flex;
+	}
+	.left{
+		width: 25%;
+		padding: 15px; //* po golemi kont-i*/
+		background: grey;
+
+	}
+	.center{
+		width: 50%;
+		padding: 15px;
+		background: white;
+	}
+	.right{
+		width: 25%;
+		padding: 15px;
+		background: grey;
+
+	}
+	.left ul {
+		list-style-type: none;
+		padding: 0;
+
+	}
+	.left a{
+		text-decoration: none;
+		color: black;
+	}
+	.card{
+		border: 1px solid grey;
+		padding: 20px;
+	}
+	.photos{
+		display: flex;
+	justify-content: space-between;
+	}
+	.photos img{
+		width: 30%;
+		border-radius: 20px;
+		border: 2px solid grey;
+	}
+	table {
+		border-collapse: collapse; /* ? съседни кл имат общи или отдлни рамки, separete отделни , collapse ob]i , ПОСТАВЯМЕ В ТАБЛЕ, НЕ В ТД!!!! */
+		margin-top: 20px;
+	}
+	td{
+		border: 1px solid black;
+		width: 50px;
+		height: 40px;
+		text-align: center;
+	}
+
+
+
+</style>
+
+	</head>
+	<body>
+		<div class="header">
+		<h1>Web Challenges</h1>
+	</div>
+		<div class="container">
+		<div class="row">
+		<div class="left">
+			<h2>Menu</h2>
+			<ul><li><a href="">Home</a></li>
+			<li><a href="">About</a></li>
+			<li><a href="">Gallery</a></li>
+			<li><a href="">Contacts</a></li></ul>
+
+		</div>
+		<div class="center">
+		<div class="card">
+		<h2>Web techs</h2>
+		<p>Programing languages</p>
+		<ul>
+			<li>Html</li>
+			<li>CSS</li>
+			<li>JavaSkript</li>
+		</ul>
+		<div class="photos">
+			<img src="https://placehold.co/120x120">
+			<img src="https://placehold.co/120x120">
+     		<img src="https://placehold.co/120x120">
+		</div>
+
+		<table id="table1">
+			<tr>
+				<td></td>
+				<td></td>
+				<td></td>
+			</tr>
+			<tr>
+				<td></td>
+				<td></td>
+				<td></td>
+			</tr>
+			<tr>
+				<td></td>
+				<td></td>
+				<td></td>
+			</tr>
+
+		</table>
+
+		<table id="table2">
+			<tr>
+				<td></td>
+				<td></td>
+				<td></td>
+			</tr>
+			<tr>
+				<td></td>
+				<td></td>
+				<td></td>
+			</tr>
+			<tr>
+				<td></td>
+				<td></td>
+				<td></td>
+			</tr>
+
+		</table>
+
+		<table id="table3">
+			<tr>
+				<td></td>
+				<td></td>
+				<td></td>
+			</tr>
+			<tr>
+				<td></td>
+				<td></td>
+				<td></td>
+			</tr>
+			<tr>
+				<td></td>
+				<td></td>
+				<td></td>
+			</tr>
+
+		</table>
+		</div>
+		</div>
+
+		<div class="right">
+			<h2>News</h2>
+			<p>Lates news</p>
+			<ul id="result"></ul> <! СЪЗДАВАМЕ ПРАЗЕН СПИСЪК В ПРАЗНАТА КЛ , с индификатро result>
+		</div>
+	</div>
+</div>
+
+
+<script>
+	const imges = document.querySelectorAll('img');
+
+imges.forEach(item => {
+    item.addEventListener('mouseenter', (e) => {
+        console.log(e.target.src);
+    });
+});
+
+//* pri натискане на линк от дясна кл меню неговият текст да се добавя в дясна кл*//
+
+const links = document.querySelectorAll('.left a'); //*намираме вс линкове*//
+const result= document.querySelector('#result');  //* имаме querSelect зщ търсим само едни ел - списъка с id = result *//
+
+links.forEach(item => { //*обхождаме вс линкове*//
+	item.addEventListener('click' , (e) =>{ //* итем - текщ линко , добава се обработчик на събитие, събитие при натискане , е = *//
+//* е - инф за настъпило събитие*//
+		e.preventDefault();   //* предотварява стандартно отваряне на линка*//
+		result.innerHTML = result.innerHTML+'<li>' + e.target.innerHTML+ '</li>';
+		//*задаваме съдрж на десен списък = запазваме досегш съдрж-е* <ли> - отв ел ос списъка//
+		//* е.таргет.иннерХТМЛ - взема съдрж от списъка*//
+
+	});
+});
+
+//* ПОПЪЛВАМЕ ТАБЛЦ С ЕЛ ОТ 10-20*//
+ 
+ const cells= document.querySelectorAll('#table1 td'); 
+ cells.forEach( item => {
+ 	let max= 20, min = 10;  //*задаваме границите*//
+ 	let rnd = Math.floor(Math.random()*(max-min+1)+min); //*генерираме произволно число*//
+	item.innerHTML = rnd;  //*записваме числото в кл*//
+ }) ; 
+
+
+const cells2= document.querySelectorAll('#table2 td'); 
+cells2.forEach( item => {
+	let max= 10 , min = 0; 
+	let rnd = Math.floor(Math.random()*(max-min+1)+ min); 
+	item.innerHTML = rnd; 
+})
+
+
+const cells3 = document.querySelectorAll('#table3 td')
+
+for(let i=0; i<cells3.length; i++) //* не <= , трябва да е < ,зщ няма кл с инд-с 9, имаме 0-8 инд-кс*//
+{
+	cells3[i].innerHTML= cells[i].innerHTML-cells2[i].innerHTML; 
+//* innerHTML - стойност в кл*//
+} 
+
+</script>
+	</body>
+
+</html>
