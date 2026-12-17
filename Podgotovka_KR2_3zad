@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital World</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0px;
+            font-family: Arial, sans-serif;
+            background: #eeeeee;
+        }
+
+        /* Центриране на съдържанието */
+        .container {
+            width: 1100px;
+            max-width: 100%;
+            margin: 0 auto;
+        }
+
+        /* Хоризонтално подреждане на елементите */
+        .row {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        /* Хедър */
+        .menu {
+            background: #263b49;
+            text-align: center;
+            padding: 20px 10px;
+            color: white;
+        }
+
+        /* Оцветяване на отделна дума */
+        .text-orange {
+            color: orange;
+        }
+
+        /* Хоризонтално меню */
+        .nav ul {
+            list-style-type: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* Разстояние между линковете */
+        .nav li {
+            margin: 0px 15px;
+        }
+        .nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .con2 {
+            background: white;
+            margin: 20px 0px;
+        }
+
+        /* Две колони с еднаква ширина */
+        .left, .right {
+            width: 50%;
+            padding: 20px;
+        }
+
+        .con2 .row {
+            align-items: center;
+        }
+
+        .con2 p {
+            color: grey;
+        }
+
+        .right img {
+            width: 100%;
+        }
+
+        /* Хоризонтална декоративна черта */
+        .line {
+            display: inline-block;
+            width: 70px;
+            height: 3px;
+            background: orange;
+        }
+
+        /* !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! */
+        .learn-more {
+            display: inline-block;
+            padding: 10px 20px;
+            border: 2px solid orange;
+            color: orange;
+        }
+        .learn-more:hover {
+            background: orange;
+            color: white;
+        }
+        /* Двете долни кутии */
+        .con3-left, .con3-right {
+            width: 49%;
+            padding: 20px;
+            background: white;
+        }
+        .con3-right p {
+            color: grey;
+        }
+        .pics {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 20px;
+        }
+
+        .pics img {
+            border-radius: 15px;
+            margin: 0px 10px;
+        }
+
+        /* Хоризонтално подреждане на таблиците */
+        .tables {
+            display: flex;
+            justify-content: space-between;
+            margin: 20px 0px;
+        }
+
+        /* Сливане на рамките */
+        table {
+            border-collapse: collapse;
+            background: white;
+        }
+
+        td {
+            width: 50px;
+            height: 40px;
+            border: 1px solid grey;
+            text-align: center;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="menu">
+
+        <h1>
+            Digital <span class="text-orange">World</span>
+        </h1>
+
+        <div class="nav">
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">Design</a></li>
+                <li><a href="">Coding</a></li>
+                <li><a href="">Contact</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="container">
+        <div class="con2">
+            <div class="row">
+
+                <div class="left">
+
+                    <h1>Explore the web</h1>
+
+                    <span class="line"></span>
+
+                    <p>
+                        Learn more about modern web
+                        technologies and digital design.
+                    </p>
+
+                    <span class="learn-more">
+                        LEARN MORE
+                    </span>
+
+                </div>
+                <div class="right">
+                    <img src="https://placehold.co/400x250"
+                         alt="Computer">
+                </div>
+
+            </div>
+        </div>
+
+        <div class="con3">
+            <div class="row">
+
+                <div class="con3-left">
+
+                    <h2>Our services</h2>
+
+                    <span class="line"></span>
+
+                    <ul>
+                        <li>Web design</li>
+                        <li>Programming</li>
+                        <li>Photography</li>
+                    </ul>
+
+                </div>
+
+                <div class="con3-right">
+
+                    <h2>Selected topic</h2>
+
+                    <!-- JavaScript ще променя този текст -->
+                    <p id="selected">No topic selected</p>
+
+                </div>
+
+            </div>
+        </div>
+
+<div class="pics">
+            <img src="https://placehold.co/100x100">
+            <img src="https://placehold.co/130x130">
+            <img src="https://placehold.co/100x100">
+        </div>
+
+        <!-- Две таблици -->
+        <div class="tables">
+
+            <!-- Първа таблица -->
+            <table id="table1">
+                <tr>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+            </table>
+
+            <!-- Втора таблица -->
+            <table id="table2">
+                <tr>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+            </table>
+
+        </div>
+
+    </div>
+
+    <script>
+
+        /* ЗАДАЧА 5:
+           При натискане на линк се заменя
+           текстът на параграфа. */
+
+        const links = document.querySelectorAll('.nav a');
+
+        // Намираме конкретния параграф по id
+        const selected = document.querySelector('#selected');
+        links.forEach(item => {
+            item.addEventListener('click', (e) => {
+                e.preventDefault();
+
+                // Заменяме текста на параграфа
+                // с текста на натиснатия линк
+                selected.innerText = e.target.innerText;
+
+            });
+
+        });
+
+
+        /* ЗАДАЧА 6:
+           При посочване снимката става кръгла.
+           В конзолата се извежда адресът й. */
+
+        // Избираме само малките изображения
+        const images = document.querySelectorAll('.pics img');
+
+        // Обхождаме всяко изображение
+        images.forEach(item => {
+
+            // При влизане с мишката
+            item.addEventListener('mouseenter', (e) => {
+
+                // Извеждаме адреса на изображението
+                console.log(e.target.src);
+
+                // Правим изображението кръгло
+                e.target.style.borderRadius = '50%';
+
+            });
+
+            // При излизане с мишката
+            item.addEventListener('mouseleave', (e) => {
+
+                // Възстановяваме първоначалното заобляне
+                e.target.style.borderRadius = '15px';
+            });
+        });
+        /* ЗАДАЧА 7:
+           Първата таблица съдържа случайни числа
+           между 5 и 15. Втората съдържа удвоените им стойности. */
+        const cells = document.querySelectorAll('#table1 td');
+        cells.forEach(item => {
+        let min = 5, max = 15;
+            let rnd = Math.floor(Math.random()*(max - min + 1) + min);
+            // Записваме числото в клетката
+            item.innerText = rnd;
+        });
+        // Намираме клетките на втората таблица
+        const cells2 = document.querySelectorAll('#table2 td');
+        for(let i = 0; i < cells2.length; i++) {
+
+            // Вземаме числото от първата таблица,
+            // превръщаме го в число и го умножаваме по 2
+            cells2[i].innerText = parseInt(cells[i].innerText) * 2;
+        }
+
+    </script>
+
+</body>
+</html>
